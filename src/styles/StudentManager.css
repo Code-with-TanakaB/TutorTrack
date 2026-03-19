@@ -1,0 +1,137 @@
+.panel {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.panel-header h2 {
+  color: #667eea;
+  margin: 0 0 0.25rem 0;
+}
+
+.panel-header p {
+  margin: 0 0 1rem 0;
+  color: #5b6472;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.student-form input,
+.student-form select {
+  border: 1px solid #d6d9e0;
+  border-radius: 8px;
+  font: inherit;
+  padding: 0.65rem 0.75rem;
+}
+
+.primary-btn {
+  border: none;
+  border-radius: 8px;
+  background: #2f6fed;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+.primary-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.student-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.student-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.student-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.student-card-header h3 {
+  margin: 0;
+  color: #1f2937;
+}
+
+.student-card-header p {
+  margin: 0.35rem 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.student-level {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #374151;
+  background: #edf2ff;
+  border-radius: 999px;
+  padding: 0.2rem 0.55rem;
+}
+
+.danger-btn {
+  border: none;
+  border-radius: 8px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+
+.student-progress-overview {
+  margin: 0.9rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.topic-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.topic-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.topic-actions {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.chip-btn {
+  border: 1px solid #cfd4dd;
+  background: #f9fafb;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.45rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .panel {
+    padding: 1rem;
+  }
+}

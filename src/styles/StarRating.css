@@ -1,0 +1,30 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.star {
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.star.filled {
+  color: #f59e0b;
+}
+
+.star:disabled {
+  cursor: default;
+}
+
+.star-rating-value {
+  color: #475569;
+  font-size: 0.88rem;
+  margin-left: 0.25rem;
+}
