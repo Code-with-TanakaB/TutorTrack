@@ -3,6 +3,19 @@ import SessionManager from './components/SessionManager';
 import StudentManager from './components/StudentManager';
 import { initializeSampleData, storage } from './utils/storage';
 
+function DoubleTLogo() {
+  return (
+    <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-teal-200 bg-gradient-to-br from-teal-100 to-cyan-50 shadow-sm md:h-14 md:w-14" aria-hidden="true">
+      <svg viewBox="0 0 64 64" className="h-9 w-9 md:h-10 md:w-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 16H38" stroke="#0F766E" strokeWidth="7" strokeLinecap="round"/>
+        <path d="M23 16V52" stroke="#0F766E" strokeWidth="7" strokeLinecap="round"/>
+        <path d="M26 23H56" stroke="#0E7490" strokeWidth="7" strokeLinecap="round"/>
+        <path d="M41 23V52" stroke="#0E7490" strokeWidth="7" strokeLinecap="round"/>
+      </svg>
+    </span>
+  );
+}
+
 function App() {
   const [students, setStudents] = useState([]);
   const [sessions, setSessions] = useState([]);
@@ -58,12 +71,15 @@ function App() {
         <header className="rounded-3xl border border-teal-200/80 bg-white/85 p-6 shadow-soft backdrop-blur-xl md:p-8">
           <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
             <div>
-              <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
-                IIE TutorTrack
-                <span className="ml-2 inline-block rounded-full bg-teal-100 px-3 py-1 align-middle text-sm font-semibold text-teal-700 md:text-base">
-                  Tanaka Bvekerwa
-                </span>
-              </h1>
+              <div className="flex flex-wrap items-center gap-3">
+                <DoubleTLogo />
+                <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
+                  IIE TutorTrack
+                  <span className="ml-2 inline-block rounded-full bg-teal-100 px-3 py-1 align-middle text-sm font-semibold text-teal-700 md:text-base">
+                    Tanaka Bvekerwa
+                  </span>
+                </h1>
+              </div>
               <p className="mt-2 text-sm text-slate-600 md:text-base">
                 Student Booking, Topic Progress, and BI-style session intelligence.
               </p>
